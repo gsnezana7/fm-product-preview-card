@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+   >
+    <link rel="stylesheet" href="normalize.css" >
+    <link rel="stylesheet" href="./styles/style.css" >
+
+    <title>Product preview card component</title>
+  </head>
+  <body>
+    <main class="container">
+      <article class="card">
+        <picture class="card__picture">
+          <source
+            srcset="images/image-product-desktop.jpg"
+            media="(min-width: 600px)"
+          >
+          <img
+            class="card__img"
+            src="images/image-product-mobile.jpg"
+            alt="Gabrielle Essence Eau De Parfum bottle"
+          >
+        </picture>
+
+        <div class="card__content">
+          <span class="card__category">Perfume</span>
+          <h1 class="card__title">Gabrielle Essence Eau De Parfum</h1>
+          <p class="text-reset card__description">
+            A floral, solar and voluptuous interpretation composed by Olivier
+            Polge, Perfumer-Creator for the House of CHANEL.
+          </p>
+
+          <div class="card__price-box">
+            <span class="card__price card__price--current">$149.99</span>
+            <span class="card__price card__price--old">$169.99</span>
+          </div>
+
+          <button class="btn-reset card__btn" type="button">
+            <img src="images/icon-cart.svg" alt="" aria-hidden="true" >
+            Add to Cart
+          </button>
+        </div>
+      </article>
+    </main>
+    <footer class="attribution">
+      <small>
+        <span class="attribution__text"> Challenge by </span>
+        <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+          >Frontend Mentor.</a
+        >
+        <span class="attribution__text"> Coded by </span>
+        <a href="https://github.com/gsnezana7/blog-preview-card">Snezana</a>
+      </small>
+    </footer>
+  </body>
+</html>

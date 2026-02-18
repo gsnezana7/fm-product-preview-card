@@ -1,0 +1,6 @@
+@use "abstracts" as *;
+
+.attribution {
+  @include site-footer;
+}
+

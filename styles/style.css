@@ -1,0 +1,173 @@
+.text-reset {
+  margin: 0;
+}
+
+.btn-reset {
+  padding: 0;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+@font-face {
+  font-family: Montserrat;
+  src: url("../fonts/Montserrat-VariableFont_wght.woff2") format("truetype-variations"), url("../fonts/Montserrat-VariableFont_wght.woff") format("truetype-variations");
+  font-weight: 100 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: Fraunces;
+  src: url("../fonts/Fraunces-VariableFont_SOFT,WONK,opsz,wght.woff2") format("truetype-variations"), url("../fonts/Fraunces-VariableFont_SOFT,WONK,opsz,wght.woff") format("truetype-variations");
+  font-weight: 100 900;
+  font-style: normal;
+}
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+img,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.875rem;
+  color: hsl(228, 12%, 48%);
+  background-color: hsl(30, 38%, 92%);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1.75rem 1rem;
+}
+
+.card {
+  display: flex;
+  overflow: hidden;
+  flex-direction: column;
+  width: 100%;
+  max-width: 22rem;
+  border-radius: 0.625rem;
+  background-color: hsl(0, 0%, 100%);
+}
+.card__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.card__content {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+}
+.card__category {
+  display: inline-block;
+  margin-bottom: 1.375rem;
+  font-size: 0.75rem;
+  color: hsl(228, 12%, 48%);
+  text-transform: uppercase;
+  letter-spacing: 0.3125rem;
+}
+.card__title {
+  margin: 0;
+  margin-bottom: clamp(1.4375rem, calc(0.1877934272vw + 1.3934859155rem), 1.5625rem);
+  font-family: "Fraunces", serif;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  color: hsl(212, 21%, 14%);
+}
+.card__description {
+  margin-bottom: clamp(1.375rem, calc(2.0066889632vw + 0.9046822742rem), 1.75rem);
+  line-height: 1.6;
+  color: hsl(228, 12%, 48%);
+}
+.card__price-box {
+  display: flex;
+  align-items: center;
+  margin-bottom: clamp(1.1875rem, calc(3.0100334448vw + 0.4820234114rem), 1.75rem);
+  gap: clamp(1rem, calc(0.3755868545vw + 0.911971831rem), 1.25rem);
+}
+.card__price--current {
+  font-family: "Fraunces", serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: hsl(158, 36%, 37%);
+}
+.card__price--old {
+  font-size: 0.8125rem;
+  color: hsl(228, 12%, 48%);
+  text-decoration: line-through;
+}
+.card__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.9375rem;
+  padding-top: clamp(0.9375rem, calc(0.0938967136vw + 0.9154929577rem), 1rem);
+  padding-bottom: clamp(1.0625rem, calc(0.0938967136vw + 1.0404929577rem), 1.125rem);
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  color: hsl(0, 0%, 100%);
+  border-radius: 0.5rem;
+  outline: none;
+  background-color: hsl(158, 36%, 37%);
+  transition: background-color 0.3s;
+  gap: 0.75rem;
+}
+.card__btn:focus-visible {
+  box-shadow: 0 0 0 3px white, 0 0 0 5px hsl(158, 36%, 37%);
+}
+@media (hover: hover) {
+  .card__btn:hover {
+    background-color: hsl(158, 42%, 18%);
+  }
+}
+.card__btn:active {
+  background-color: hsl(158, 42%, 13%);
+}
+.card__btn img {
+  width: 0.9375rem;
+}
+@media (width >= 600px) {
+  .card {
+    flex-direction: row;
+    width: 100%;
+    max-width: 37.5rem;
+  }
+  .card .card__picture {
+    width: 50%;
+    height: 100%;
+  }
+  .card .card__content {
+    width: 50%;
+  }
+  .card .card__price-box {
+    gap: 1.25rem;
+  }
+}
+
+.attribution {
+  margin-top: 1.5rem;
+  font-size: 0.6875rem;
+  text-align: center;
+}
+.attribution a {
+  font-weight: 700;
+  color: hsl(228, 45%, 44%);
+  text-decoration: none;
+}
+.attribution a:hover {
+  text-decoration: underline;
+}/*# sourceMappingURL=style.css.map */
