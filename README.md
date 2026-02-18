@@ -10,10 +10,15 @@ Users should be able to:
 - View the optimal layout for the interface depending on their device's screen size.
 - See hover and focus states for all interactive elements on the page.
 
+
+### Screenshot
+
+![](./screenshot.jpg)
+
 ### Links
 
-- Solution URL: [Add your GitHub link here]
-- Live Site URL: [Add your GitHub Pages/Vercel link here]
+- Solution URL: [Add solution URL here](https://github.com/gsnezana7/social-links-profile)
+- Live Site URL: [Add your GitHub Pages/Vercel link here](https://gsnezana7.github.io/fm-product-preview-card/)
 
 ## My process
 
