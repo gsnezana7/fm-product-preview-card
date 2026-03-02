@@ -27,7 +27,7 @@
 
   &__category {
     display: inline-block;
-    margin-bottom: rem(22);
+    margin-block-end: rem(22);
     font-size: rem(12);
     color: $grey;
     text-transform: uppercase;
@@ -36,7 +36,7 @@
 
   &__title {
     margin: 0;
-    margin-bottom: fluid(23, 25);
+    margin-block-end: fluid(23, 25);
     font-family: $ff-fraunces;
     font-size: rem(32);
     font-weight: 700;
@@ -45,7 +45,7 @@
   }
 
   &__description {
-    margin-bottom: fluid(22, 28, 375, 674);
+    margin-block-end: fluid(22, 28, 375, 674);
     line-height: 1.6;
     color: $grey;
   }
@@ -53,7 +53,7 @@
   &__price-box {
     display: flex;
     align-items: center;
-    margin-bottom: fluid(19, 28, 375, 674);
+    margin-block-end: fluid(19, 28, 375, 674);
     gap: fluid(16, 20);
   }
 
@@ -77,8 +77,7 @@
     align-items: center;
     justify-content: center;
     padding: rem(15);
-    padding-top: fluid(15, 16);
-    padding-bottom: fluid(17, 18);
+    padding-inline: fluid(15, 16) fluid(17, 18);
     font-family: $ff-montserrat;
     font-weight: 700;
     color: $white;

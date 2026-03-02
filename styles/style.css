@@ -73,7 +73,7 @@ body {
 }
 .card__category {
   display: inline-block;
-  margin-bottom: 1.375rem;
+  margin-block-end: 1.375rem;
   font-size: 0.75rem;
   color: hsl(228, 12%, 48%);
   text-transform: uppercase;
@@ -81,7 +81,7 @@ body {
 }
 .card__title {
   margin: 0;
-  margin-bottom: clamp(1.4375rem, calc(0.1877934272vw + 1.3934859155rem), 1.5625rem);
+  margin-block-end: clamp(1.4375rem, calc(0.1877934272vw + 1.3934859155rem), 1.5625rem);
   font-family: "Fraunces", serif;
   font-size: 2rem;
   font-weight: 700;
@@ -89,14 +89,14 @@ body {
   color: hsl(212, 21%, 14%);
 }
 .card__description {
-  margin-bottom: clamp(1.375rem, calc(2.0066889632vw + 0.9046822742rem), 1.75rem);
+  margin-block-end: clamp(1.375rem, calc(2.0066889632vw + 0.9046822742rem), 1.75rem);
   line-height: 1.6;
   color: hsl(228, 12%, 48%);
 }
 .card__price-box {
   display: flex;
   align-items: center;
-  margin-bottom: clamp(1.1875rem, calc(3.0100334448vw + 0.4820234114rem), 1.75rem);
+  margin-block-end: clamp(1.1875rem, calc(3.0100334448vw + 0.4820234114rem), 1.75rem);
   gap: clamp(1rem, calc(0.3755868545vw + 0.911971831rem), 1.25rem);
 }
 .card__price--current {
@@ -115,8 +115,7 @@ body {
   align-items: center;
   justify-content: center;
   padding: 0.9375rem;
-  padding-top: clamp(0.9375rem, calc(0.0938967136vw + 0.9154929577rem), 1rem);
-  padding-bottom: clamp(1.0625rem, calc(0.0938967136vw + 1.0404929577rem), 1.125rem);
+  padding-inline: clamp(0.9375rem, calc(0.0938967136vw + 0.9154929577rem), 1rem) clamp(1.0625rem, calc(0.0938967136vw + 1.0404929577rem), 1.125rem);
   font-family: "Montserrat", sans-serif;
   font-weight: 700;
   color: hsl(0, 0%, 100%);
