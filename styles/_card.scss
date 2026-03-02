@@ -99,7 +99,7 @@
     }
 
     &:active {
-      background-color: color.adjust($green-700, 5%);
+      background-color: color.adjust($green-700, $lightness: 5%);
     }
 
     img {

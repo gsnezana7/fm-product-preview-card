@@ -135,7 +135,7 @@ body {
   }
 }
 .card__btn:active {
-  background-color: hsl(158, 42%, 13%);
+  background-color: hsl(158, 42%, 23%);
 }
 .card__btn img {
   width: 0.9375rem;
@@ -170,4 +170,7 @@ body {
 }
 .attribution a:hover {
   text-decoration: underline;
+}
+.attribution__text {
+  color: hsl(0, 15.57%, 29.25%);
 }/*# sourceMappingURL=style.css.map */
